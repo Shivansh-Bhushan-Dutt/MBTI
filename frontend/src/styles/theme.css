@@ -1,0 +1,32 @@
+@theme {
+  --font-size: 16px;
+  --color-background: #ffffff;
+  --color-foreground: #171717;
+  --color-primary: #ec4899;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #fce7f3;
+  --color-secondary-foreground: #831843;
+  --color-muted: #fdf2f8;
+  --color-muted-foreground: #9f1239;
+  --color-accent: #fbcfe8;
+  --color-accent-foreground: #831843;
+  --color-border: rgba(236, 72, 153, 0.2);
+  --color-ring: #ec4899;
+  --radius: 0.625rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+
+  html {
+    font-size: var(--font-size);
+  }
+}
+
